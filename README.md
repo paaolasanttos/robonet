@@ -160,32 +160,6 @@ A plataforma é destinada principalmente a:
 
 ---
 
-## 📂 Estrutura do projeto
-
-A estrutura poderá ser organizada de acordo com a separação entre front-end e back-end:
-
-```text
-RoboNet/
-│
-├── frontend/
-│   ├── src/
-│   └── package.json
-│
-├── backend/
-│   ├── src/
-│   │   └── main/
-│   │       ├── java/
-│   │       └── resources/
-│   └── pom.xml
-│
-│
-└── README.md
-```
-
-> A estrutura acima representa uma organização sugerida e pode ser ajustada conforme a implementação do projeto.
-
----
-
 ## 🚀 Como executar o projeto
 
 ### Arquitetura de deploy
